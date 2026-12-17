@@ -28,6 +28,6 @@ _____
 
 ## Debrief
 
-- **What worked:** _____
-- **What broke / felt like a toy:** _____
-- **What I'd change next pass:** _____
+- **What worked:** Adding items as cards, grouped by section
+- **What broke / felt like a toy:** Delegate task was not clear
+- **What I'd change next pass:** adding more clarity in what each action does
