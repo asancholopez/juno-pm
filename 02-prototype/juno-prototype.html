@@ -8,11 +8,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light}
+:root,:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#F4F5F7;color:#14161A;font:16px/1.5 Inter,system-ui,sans-serif}
 a{color:#2F3FC4}a:hover{color:#1F2A8A}
-button{font-family:inherit;cursor:pointer}
+button{font-family:inherit;cursor:pointer;color:#14161A}
 button:focus-visible,textarea:focus-visible{outline:3px solid #2F3FC4;outline-offset:2px}
 h1,h2,h3,p{margin:0}
 .root{height:100vh;display:flex;flex-direction:column}
@@ -28,13 +28,13 @@ header{background:#14161A;color:#fff;padding:16px 32px;display:flex;flex-wrap:wr
 .btn:hover{filter:brightness(.95)}
 .scan{padding:14px 32px;background:#fff;border-bottom:1px solid #E1E4E9;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:13px;color:#4A505A;flex-shrink:0}
 .scan b{color:#14161A}
-.split{flex:1;min-height:0;display:grid;grid-template-columns:minmax(380px,5fr) minmax(0,7fr);gap:24px;padding:24px 32px}
+.split{flex:1;min-height:0;display:grid;grid-template-columns:minmax(260px,5fr) minmax(0,7fr);gap:24px;padding:24px 32px}
 .pane{min-height:0;overflow-y:auto}
 nav{display:flex;flex-direction:column;gap:20px;padding-right:8px}
 .sec{display:flex;flex-direction:column;gap:8px}
 .sec h2{display:flex;align-items:center;gap:8px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#4A505A}
 .sec h2 i{width:10px;height:10px;border-radius:3px}
-.q{text-align:left;min-height:44px;padding:12px 14px;border-radius:10px;background:#fff;border:1px solid #E1E4E9;display:flex;flex-direction:column;gap:6px}
+.q{color:#14161A;text-align:left;min-height:44px;padding:12px 14px;border-radius:10px;background:#fff;border:1px solid #E1E4E9;display:flex;flex-direction:column;gap:6px}
 .q:hover{border-color:#9AA2B1}
 .q.sel{border:2px solid #2F3FC4;padding:11px 13px}
 .q.done{opacity:.6}.q.done.sel{opacity:1}
@@ -47,7 +47,7 @@ article{background:#fff;border:1px solid #E1E4E9;border-radius:14px;padding:28px
 .tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:4px 10px;border-radius:6px}
 article h1{font:600 28px/1.2 'Space Grotesk',sans-serif}
 .lead{font-size:16px;line-height:1.55;color:#2A2E35}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .box{background:#F4F5F7;border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px;font-size:14px}
 .box h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#4A505A}
 h3.h{font-size:15px}
@@ -73,8 +73,9 @@ textarea:focus{outline:3px solid #2F3FC4;outline-offset:-3px}
 .pi{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:10px 0;border-top:1px solid #ECEDEF}
 .pi>div{flex:1 1 400px;display:flex;flex-direction:column;gap:4px}
 [hidden]{display:none!important}
-@media (max-width:1100px){.root{height:auto;min-height:100vh}.split{grid-template-columns:1fr}.pane{overflow:visible}}
-@media (max-width:600px){header,.scan,.split,.plan{padding-inline:16px}.two{grid-template-columns:1fr}article{padding:20px}}
+@media (max-width:1100px){header,.scan{padding:12px 20px}.split{gap:16px;padding:16px 20px}article{padding:20px 22px;gap:18px}article h1{font-size:24px}.q .s{-webkit-line-clamp:1}.guard{font-size:12px}}
+@media (max-width:640px){.root{height:auto;min-height:100vh}.split{grid-template-columns:1fr}.pane{overflow:visible}}
+@media (max-width:600px){header,.scan,.split,.plan{padding-inline:16px}}
 @media (prefers-reduced-motion:reduce){.bar div{transition:none}}
 </style>
 </head>
