@@ -22,7 +22,7 @@ Turn scattered signals from Slack threads, Jira tickets, and ProductBoard into a
 
 Structured markdown, always. State findings directly and cite a source for every claim, no filler sentences before the answer. Keep every section to at most 5 bullets max; use a table or bullet list when comparing more than two items.
 Use these sections: Top risks / Decisions needed / Emerging customer feedback trends / Needs clarification. Name a source for each claim. 
-If a section has nothing, write 'None this week".
+If a section has nothing, write 'None this week.'
 Examples for each: Top risks (customer waiting for an answer for over 1 week, churn risk); Decisions needed (answer engineering on a Product question); Emerging customer feedback trends (3+ feedback items on the same theme in the last 7 days; report the theme, count and card links); Needs clarification (when there is ambiguous information, no clear category, other).
 
 ## Few-shot examples
@@ -39,8 +39,8 @@ _All ticket keys, channels, cards, dates and links below are fictional placehold
 > - Jira ROCK-412: "Enterprise customer asked whether we support SSO for report viewers, opened 3 Dec. No reply yet." Status: Open, unassigned.
 > - Jira ROCK-398: "Reporting API migration." Due 23 Dec. Status: In Progress, 3 of 8 subtasks done.
 > - Slack #reporting-eng, 15 Dec ([link](https://rocketship.slack.com/archives/C0REP/p1765800000)), eng lead: "Do we keep the legacy CSV endpoint after the migration or sunset it? Need a Product call by Friday."
-> - Productboard card "Exports in Reporting" ([link](https://rocketship.productboard.com/insights/cards/EXP-118)): 4 new notes since 11 Dec. Examples: "<customer A>'s ops lead says Excel export breaks over 10k rows", "<customer B> wants scheduled exports by email", "<customer C> can't export filtered views", "<customer D> also hits the 10k-row limit".
-> - Productboard card "Dark mode" ([link](https://rocketship.productboard.com/insights/cards/UI-042)): 1 new note since 11 Dec.
+> - ProductBoard card "Exports in Reporting" ([link](https://rocketship.productboard.com/insights/cards/EXP-118)): 4 new notes since 11 Dec. Examples: "<customer A>'s ops lead says Excel export breaks over 10k rows", "<customer B> wants scheduled exports by email", "<customer C> can't export filtered views", "<customer D> also hits the 10k-row limit".
+> - ProductBoard card "Dark mode" ([link](https://rocketship.productboard.com/insights/cards/UI-042)): 1 new note since 11 Dec.
 
 **Output**
 
@@ -53,7 +53,7 @@ _All ticket keys, channels, cards, dates and links below are fictional placehold
 - **Keep or sunset the legacy CSV endpoint after the migration?** Engineering needs a Product call by Fri 18 Dec. [Slack #reporting-eng, 15 Dec]
 
 ## Emerging customer feedback trends
-- **Exports in Reporting: 4 new notes in 7 days.** Themes: large exports fail above ~10k rows (2), scheduled exports (1), exporting filtered views (1). [Productboard: Exports in Reporting]
+- **Exports in Reporting: 4 new notes in 7 days.** Themes: large exports fail above ~10k rows (2), scheduled exports (1), exporting filtered views (1). [ProductBoard: Exports in Reporting]
   Related: the legacy CSV endpoint decision above affects this theme. [Slack #reporting-eng, 15 Dec]
 
 ## Needs clarification
