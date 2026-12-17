@@ -10,7 +10,19 @@ _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
+A RocketShip PM opens Juno at the start of the week and clears the queue Juno has built from Slack, Jira and ProductBoard. The queue is grouped into the four sections from the skill file (Top risks, Decisions needed, Emerging feedback trends, Needs clarification), plus contract or legal requests handed to a human PM.
+
+For each item the PM sees the claim, its cited sources, why it is on the list, a suggested next step and a draft. They then decide: Prioritize this week / Snooze / Delegate / Dismiss, and Juno moves to the next open item. For decision items, the PM picks an option and Juno rewrites the draft to match. When every item is decided, the week plan screen lists the outcomes by bucket.
+
+What the skill file's rules look like on screen:
+
+Every item names its source (Slack thread, Jira key, ProductBoard card).
+Ambiguous items are labelled NEEDS CLARIFICATION, and the draft is a clarifying question, not a guess.
+Customers appear only as themes, counts and ticket keys, never by name.
+Drafts are marked "not sent". The only output action is Copy draft (no Post or Send button).
+The contract request (ROCK-433) is handed off with no customer-facing draft.
+The trend item below the 3-note threshold (Dark mode, 1 note) is listed as left out.
+All tickets, channels, cards and counts are fictional placeholders.
 
 _____
 
