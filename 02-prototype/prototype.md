@@ -6,7 +6,9 @@
 
 _The public share URL from your build tool. No share URL? A screenshot of the working flow is fine, the prompt is what is assessed._
 
-[Juno PM · Monday triage prototype](https://claude.ai/artifact/UzW21vBUovjsryCR8idXwy) (Claude artifact, clickable; private until shared)
+[Juno PM · Monday triage prototype](https://claude.ai/artifact/GFAunXmaqUqWH129annDH9) (clickable page; private until shared). The same file is in this folder: [`juno-prototype.html`](juno-prototype.html), which opens in any browser.
+
+Design canvas version (click Play to use it): [canvas](https://claude.ai/artifact/UzW21vBUovjsryCR8idXwy)
 
 ## What it demonstrates
 
