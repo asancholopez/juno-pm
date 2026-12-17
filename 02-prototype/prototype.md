@@ -4,7 +4,7 @@
 
 ## Prototype link
 
-_The public share URL from your build tool. No share URL? A screenshot of the working flow is fine, the prompt is what is assessed._
+https://htmlpreview.github.io/?https://github.com/asancholopez/juno-pm/blob/claude/gallant-noether-pz94o1/02-prototype/juno-prototype.html
 
 _____
 
