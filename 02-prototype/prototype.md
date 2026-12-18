@@ -28,6 +28,10 @@ _____
 
 ## Debrief
 
-- **What worked:** Adding items as cards, grouped by section
-- **What broke / felt like a toy:** Delegate task was not clear
-- **What I'd change next pass:** adding more clarity in what each action does
+- **What worked:** Grouping items as cards under the skill file's sections (Top risks, Decisions needed, Emerging feedback trends, Needs clarification, plus Handed to human PM). Clicking a card opens it on the right without losing your place in the queue. That kept the flow "scan, open, decide, next" instead of jumping between Slack, Jira and ProductBoard. The skill file's guardrails showed up on screen instead of staying rules on paper
+- **What broke / felt like a toy:** The Delegate action was unclear. It changes the item's status to "Delegated" but doesn't ask to whom. It records no owner or due date and produces nothing the PM can hand over, so the item disappears from the queue with no follow-up. The same happened with Snooze. Nothing says when/if the item will come back.
+- **What I'd change next pass:** adding more clarity in what each action does before the button is clicked: 
+-- Delegate asks for an owner and an optional due date. It then rewrites the draft as a handoff message to that person ("Can you take ROCK-412? Context: …"), and the week plan lists who owns what.
+-- A one-line description under each button, e.g. "Snooze: returns to your queue Mon 21 Dec" or "Dismiss: removed from this week, kept in history".
+-- A short confirmation after each decision, with an Undo, so the PM trusts that nothing was lost when the queue moves on.
+-- Lastly and maybe... make explicit why items are in this order. Show the urgency/imporance behind each item, such as days waiting or a deadline, so "what first" is explicit rather than implied by the list order.
