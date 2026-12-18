@@ -23,7 +23,7 @@ RocketShip PMs need this handled: Juno pulls signals from Slack, Jira and Produc
 
 Fetch it on demand. It should have access to Slack, Jira and ProductBoard. In each space, it should be able to search and bring links and references for:
 
-- **Slack** conversations from defined channels with Engineering and other stakeholders, where the PM name is mentioned.
+- **Slack** conversations from defined channels with Engineering and other stakeholders, in addition to conversations where the PM name is mentioned.
 - **Jira** tickets where the PM is tagged, that pertain to epics the PM-Eng Team is assigned to.
 - **ProductBoard** cards with feedback items relative to the areas of purview of the PM.
 
